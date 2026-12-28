@@ -6,3 +6,7 @@ full/
 quick/*.png
 quick/fold*.pt
 .env*
+
+backup_*/
+*.partial/
+runs/

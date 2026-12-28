@@ -1,0 +1,18 @@
+﻿split,kind,strategy,count
+review,low,U-Net,10
+review,low,γ 0.3 · 增益 1×,4
+review,low,γ 0.35 · 增益 1×,2
+review,low,γ 0.4 · 增益 1×,1
+review,low,γ 0.55 · 增益 2×,14
+review,low,γ 0.7 · 增益 4×,1
+review,low,γ 0.7 · 增益 4× · 降噪,14
+review,low,γ 0.8 · 增益 8× · 降噪,39
+review,low,γ 0.9 · 增益 14× · 降噪,14
+review,low,原图,1
+review,normal,原图,100
+test,low,γ 0.3 · 增益 1×,1
+test,low,γ 0.55 · 增益 2×,2
+test,low,γ 0.7 · 增益 4× · 降噪,4
+test,low,γ 0.8 · 增益 8× · 降噪,5
+test,low,γ 0.9 · 增益 14× · 降噪,3
+test,normal,原图,15
