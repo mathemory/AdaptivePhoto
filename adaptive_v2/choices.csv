@@ -1,0 +1,6 @@
+split,kind,strategy,0
+holdout,low,U-Net,99
+holdout,low,原图,1
+holdout,normal,原图,100
+test,low,U-Net,15
+test,normal,原图,15

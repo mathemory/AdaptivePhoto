@@ -1,0 +1,32 @@
+test 45
+holdout 345
+                                 psnr      ssim        mae          ms
+split   kind   method                                                 
+holdout low    U-Net        17.876716  0.780327  30.506352    5.879969
+               adaptive     17.674610  0.760697  31.343745   18.001828
+               adaptive_v2  17.935515  0.785116  30.240708  117.513604
+               fixed_tta    17.902590  0.784167  30.469888   74.389165
+        normal U-Net         8.973188  0.707266  87.826324    5.843374
+               adaptive           inf  1.000000   0.000000   13.645291
+               adaptive_v2        inf  1.000000   0.000000   13.435864
+test    low    U-Net        18.131081  0.747952  29.443461    5.977904
+               adaptive     17.905177  0.741071  30.130103   18.714919
+               adaptive_v2  18.160447  0.752416  29.402430  144.272220
+               fixed_tta    18.160447  0.752416  29.402430   75.640539
+        normal U-Net         8.759403  0.674508  89.366827    5.879278
+               adaptive           inf  1.000000   0.000000   13.693184
+               adaptive_v2        inf  1.000000   0.000000   13.554198
+split    kind    strategy
+holdout  low     U-Net        99
+                 原图            1
+         normal  原图          100
+test     low     U-Net        15
+         normal  原图           15
+dtype: int64
+     split   baseline      mean     lower     upper  wins  ties  losses
+0  holdout      U-Net  0.004789  0.003393  0.007199    98     0       2
+1  holdout   adaptive  0.024419  0.016401  0.033032    93     1       6
+2  holdout  fixed_tta  0.000949  0.000000  0.002846     1    99       0
+3     test      U-Net  0.004464  0.003669  0.005312    15     0       0
+4     test   adaptive  0.011345  0.003950  0.021918    15     0       0
+5     test  fixed_tta  0.000000  0.000000  0.000000     0    15       0

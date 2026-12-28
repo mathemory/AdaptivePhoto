@@ -1,0 +1,5 @@
+* Running on local URL:  http://127.0.0.1:7861
+* To create a public link, set `share=True` in `launch()`.
+Loaded as API: http://127.0.0.1:7861/
+PASS full 15 native images, all strategies, charts, single & batch API
+Closing server running on port: 7861

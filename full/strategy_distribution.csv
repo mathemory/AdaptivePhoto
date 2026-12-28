@@ -1,0 +1,13 @@
+﻿split,kind,strategy,count
+holdout,low,U-Net,65
+holdout,low,γ 0.55 · 增益 2×,3
+holdout,low,γ 0.7 · 增益 4× · 降噪,6
+holdout,low,γ 0.8 · 增益 8× · 降噪,20
+holdout,low,γ 0.9 · 增益 14× · 降噪,5
+holdout,low,原图,1
+holdout,normal,原图,100
+test,low,U-Net,12
+test,low,γ 0.35 · 增益 1× · 降噪,1
+test,low,γ 0.7 · 增益 4× · 降噪,1
+test,low,γ 0.8 · 增益 8× · 降噪,1
+test,normal,原图,15

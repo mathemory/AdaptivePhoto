@@ -1,0 +1,8 @@
+views  grouping
+1      median      0.760535
+       pooled      0.758658
+4      median      0.763012
+       pooled      0.761244
+8      median      0.763117
+       pooled      0.762090
+Name: ssim, dtype: float64 {'views': 8, 'grouping': 'pooled', 'leaf': 10, 'margin': 0.08, 'ssim': np.float64(0.7620678305625915), 'fixed': np.float64(0.7620678305625915), 'wins': np.int64(0), 'losses': np.int64(0), 'protected': 35}
